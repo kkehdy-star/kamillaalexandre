@@ -1,0 +1,5 @@
+nome = input("Digite seu nome:Kamilla")
+print=("Olá", nome)
+    
+idade= int(input("Digite sua idade:36"))
+print(("sua idade é: ", idade))
